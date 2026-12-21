@@ -12,6 +12,7 @@
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.38%2B-02569B?logo=flutter&logoColor=white">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-6-F05138?logo=swift&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/status-early%20access-0A84FF">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-34C759"></a>
 </p>
 
 ---
@@ -149,4 +150,4 @@ Architecture, test plans and protocol details: [docs/development.md](docs/develo
 
 ## License
 
-No license has been chosen yet, so all rights are reserved by the author. Contact the author through GitHub about using NetPilot in your own products.
+NetPilot is open source under the [MIT License](LICENSE). You can use, modify and distribute it, including commercially, as long as you keep the copyright notice.
