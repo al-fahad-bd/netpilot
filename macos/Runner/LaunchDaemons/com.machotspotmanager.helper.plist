@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  NetPilot privileged helper. Copied into
+  NetPilot.app/Contents/Library/LaunchDaemons/ by scripts/embed_helper.sh
+  and registered by the app with SMAppService.daemon(plistName:). Not installed
+  into /Library/LaunchDaemons by hand.
+-->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.machotspotmanager.helper</string>
+	<key>BundleProgram</key>
+	<string>Contents/MacOS/hotspot-helper</string>
+	<key>AssociatedBundleIdentifiers</key>
+	<array>
+		<string>com.machotspotmanager.app</string>
+	</array>
+	<key>MachServices</key>
+	<dict>
+		<key>com.machotspotmanager.helper</key>
+		<true/>
+	</dict>
+	<!-- Start at boot so stored policies are re-applied before anyone opens the app. -->
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ProcessType</key>
+	<string>Background</string>
+</dict>
+</plist>

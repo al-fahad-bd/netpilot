@@ -1,0 +1,22 @@
+// Application-level settings for the Runner target.
+//
+// This may be replaced with something auto-generated from metadata (e.g., pubspec.yaml) in the
+// future. If not, the values below would default to using the project name when this becomes a
+// 'flutter create' template.
+
+// The application's name. By default this is also the title of the Flutter window.
+PRODUCT_NAME = NetPilot
+
+// The application's bundle identifier
+// Must match HelperIdentity.appIdentifier and AssociatedBundleIdentifiers in
+// Runner/LaunchDaemons/com.machotspotmanager.helper.plist.
+PRODUCT_BUNDLE_IDENTIFIER = com.machotspotmanager.app
+
+// The copyright displayed in application information
+PRODUCT_COPYRIGHT = Copyright © 2026 NetPilot. All rights reserved.
+
+// Code signing. Optional, local and git-ignored: copy Signing.xcconfig.example to
+// Signing.xcconfig and set your own Apple Development team. Without it builds are
+// ad-hoc signed, and macOS refuses to launch the privileged helper from a rebuilt
+// ad-hoc app (AMFI "Launch Constraint Violation"), see docs/helper.md.
+#include? "Signing.xcconfig"

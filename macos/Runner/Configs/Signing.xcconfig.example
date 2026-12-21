@@ -1,0 +1,7 @@
+// Copy to Signing.xcconfig (git-ignored) and fill in your own team.
+// Find it with: security find-identity -v -p codesigning, then the certificate's OU:
+//   security find-certificate -c "Apple Development: you@example.com" -p | openssl x509 -noout -subject
+DEVELOPMENT_TEAM = ABCDE12345
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = Apple Development
+PROVISIONING_PROFILE_SPECIFIER =
