@@ -35,6 +35,15 @@ The Xcode build compiles `native/`'s `hotspot-helper` product and embeds it in t
 
 In mock mode, the sidebar shows a `MOCK DATA` badge, policies are labelled **Simulated**, and nothing touches the network.
 
+## Release DMG
+
+```bash
+macos/scripts/make_release_dmg.sh                               # build/release/NetPilot-<version>.dmg + .sha256
+NOTARY_PROFILE=netpilot-notary macos/scripts/make_release_dmg.sh  # also notarize and staple
+```
+
+The script uses a **Developer ID Application** certificate for the team in `Signing.xcconfig` when one is in the keychain. It re-signs with the hardened runtime and, if `NOTARY_PROFILE` is set, notarizes and staples the DMG. Without a Developer ID certificate, it keeps the development signature, and other Macs open the app only after System Settings → Privacy & Security → **Open Anyway**. Setup steps are in the script header.
+
 ## Command-line tool
 
 ```bash
