@@ -110,10 +110,11 @@ def hero(width=1600):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     hero().save(OUT / "hero.png", optimize=True)
-    for name, out in [("dashboard", "dashboard-light"), ]:
+    # Three light, two dark; the README grid alternates them.
+    for name, out in [("devices", "devices"), ("traffic_analytics", "analytics"),
+                      ("dashboard", "dashboard-light")]:
         framed(name, dark=False).save(OUT / f"{out}.png", optimize=True)
-    for name, out in [("devices", "devices"), ("bandwidth_control", "bandwidth"),
-                      ("traffic_analytics", "analytics"), ("schedules", "schedules")]:
+    for name, out in [("bandwidth_control", "bandwidth"), ("schedules", "schedules")]:
         framed(name, dark=True).save(OUT / f"{out}.png", optimize=True)
     for p in sorted(OUT.glob("*.png")):
         print(f"{p.name}: {p.stat().st_size // 1024} KB")

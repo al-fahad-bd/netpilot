@@ -48,7 +48,7 @@ Limits keep working when the app is closed and after a restart.
   </tr>
   <tr>
     <td width="50%"><img src="docs/images/schedules.png" alt="Schedules"><br><sub><b>Schedules</b>: time-based limits and blocks that run on their own.</sub></td>
-    <td width="50%"><img src="docs/images/dashboard-light.png" alt="Dashboard in light mode"><br><sub><b>Light and dark</b>: follows your Mac's appearance.</sub></td>
+    <td width="50%"><img src="docs/images/dashboard-light.png" alt="Dashboard in light mode"><br><sub><b>Dashboard</b>: live speed and data use at a glance. Light and dark follow your Mac's appearance.</sub></td>
   </tr>
 </table>
 
